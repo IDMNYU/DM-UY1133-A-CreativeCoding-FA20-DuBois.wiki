@@ -1,4 +1,4 @@
-![NYU Tandon IDM Logo](https://raw.githubusercontent.com/IDMNYU/assets/master/IDM.png)
+![NYU Tandon IDM Logo](https://raw.githubusercontent.com/IDMNYU/assets/master/IDM.png width="50%")
 
 **Creative Coding**
 
