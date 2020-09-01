@@ -1,4 +1,4 @@
-![NYU Tandon Logo](http://archive.engineering.nyu.edu/files/tandon_long_black.png)
+![NYU Tandon IDM Logo](https://raw.githubusercontent.com/IDMNYU/assets/master/IDM.png)
 
 **Creative Coding**
 
