@@ -47,19 +47,23 @@ In addition, we’ll be looking at other creative coding environments, notably A
 
 There is no required textbook for this class, but some excellent ones around Creative Coding are:
 
-Getting Started with p5.js, by Lauren McCarthy, Casey Reas, and Ben Fry.  https://p5js.org/books/
+__Getting Started with p5.js__, by Lauren McCarthy, Casey Reas, and Ben Fry.  https://p5js.org/books/
 
-Processing: A Programming Handbook for Visual Designers and Artists, by Casey Reas and Ben Fry.  ISBN: 0262182629.
+__Processing: A Programming Handbook for Visual Designers and Artists__, by Casey Reas and Ben Fry.  ISBN: 0262182629.
 
-Nature of Code, by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
+__Nature of Code,__ by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
 
-Code that we create in class (as well as this syllabus) will be published on the class GitHub:
+Code that we create in class (as well as this syllabus) will be published on the class GitHub...
 
-https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA20-DuBois
+[https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA20-DuBois](https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA20-DuBois)
 
-and we will be doing most of our work on OpenProcessing, a collaborative site for p5.js:
+We will use a Slack channel for discussions, on the IDM Creative Coding Slack...
 
-https://www.openprocessing.org
+[http://idm-cc.slack.com](http://idm-cc.slack.com)
+
+and, most importantly, we will be doing most of our work on OpenProcessing, a collaborative site for p5.js...
+
+[https://www.openprocessing.org](https://www.openprocessing.org)
 
 **Assignments and Grades**
 
@@ -72,39 +76,39 @@ For this class, there will be weekly homework, a midterm programming exam, and a
 
 **Students With Disabilities**
 
-If you are student with a disability who is requesting accommodations, please contact New York University’s Moses Center for Students with Disabilities at 212-998-4980 or mosescsd@nyu.edu.  You must be registered with CSD to receive accommodations.  Information about the Moses Center can be found at www.nyu.edu/csd. The Moses Center is located at 726 Broadway on the 2nd floor.
+If you are student with a disability who is requesting accommodations, please contact New York University’s Moses Center for Students with Disabilities at 212-998-4980 or mosescsd@nyu.edu.  You must be registered with CSD to receive accommodations.  Information about the Moses Center can be found at [www.nyu.edu/csd](www.nyu.edu/csd). The Moses Center is located at 726 Broadway on the 2nd floor.
 
 **Class Schedule**
 
-This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
+This schedule is subject to change depending on the interests and pace of the class, etc. In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/3):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
+**Week 1 (9/3):** Introduction to the class. Sign up for OpenProcessing and Slack. Making our first p5 sketch, and the basics of functional programming.   
 
-**Week 2 (9/8, 9/10):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
+**Week 2 (9/8, 9/10):** Variables and simple data types. Math and stochastic behavior. 2D Graphics, Color, and Mouse interactivity.
 
-**Week 3 (9/15, 9/17):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
+**Week 3 (9/15, 9/17):** Conditionals, loops, and algorithm design. Keyboard interactivity. Sprite animation and tweening.
 
-**Week 4 (9/22, 9/24):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
+**Week 4 (9/22, 9/24):** Mapping, filters, and functions. Data Structures, Arrays, and Strings. Working with text and fonts.
 
-**Week 5 (9/29, 10/1):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
+**Week 5 (9/29, 10/1):** Objects and classes. Sound and MIDI. Using external APIs in Javascript.
 
-**Week 6 (10/6, 10/8):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
+**Week 6 (10/6, 10/8):** Arduinos, sensors, and HCI. Serial communication. Introduction to Node.
 
-**Week 7 (10/13, 10/15):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
+**Week 7 (10/13, 10/15):** Modularity and recursion. Visualization and simulation. Midterm assigned.
 
-**Week 8 (10/20, 10/22):** Image processing.  Midterm due.
+**Week 8 (10/20, 10/22):** Image processing. Midterm due.
 
 **Week 9 (10/27, 10/29):** Computer vision.
 
-**Week 10 (11/3, 11/5):** Video access and non-linear narrative.  Decision trees.
+**Week 10 (11/3, 11/5):** Video access and non-linear narrative. Decision trees.
 
-**Week 11 (11/10, 11/12):** Event handling.  Physics simulations and OpenGL.
+**Week 11 (11/10, 11/12):** Event handling. Physics simulations and OpenGL.
 
-**Week 12 (11/17, 11/19):** Complex data structures.  Web calls and APIs, and full-stack development.
+**Week 12 (11/17, 11/19):** Complex data structures. Web calls and APIs, and full-stack development.
 
-**Week 13 (11/24):** Databases.  Interactive visualization.
+**Week 13 (11/24):** Databases. Interactive visualization.
 
-**Week 14 (12/1, 12/3):** Network communication.  Collaborative systems.
+**Week 14 (12/1, 12/3):** Network communication. Collaborative systems.
 
 **Week 15 (12/8, 12/10):** Final Project Meetings, general debugging, a guest speaker.
 
