@@ -37,7 +37,7 @@ Students in this course will:
 
 **Prerequisites / Software**
 
-This class assumes you’ve taken DM-UY 1123 (Visual Foundation Studio).  We’ll be doing most of the work in this class in Javascript, using a creative coding framework called P5.js:
+This class has no prerequisites. We’ll be doing most of the work in this class in Javascript, using a creative coding framework called P5.js:
 
 http://p5js.org
 
